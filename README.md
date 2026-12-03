@@ -1,4 +1,4 @@
-# EDM Games · Woof Box - Dog Logic Puzzle
+# EDM Games · Woof Box - Dog Logic Puzzle & Crate Escape
 
 Static developer website. No build step, external fonts, JavaScript, or site analytics.
 
@@ -23,4 +23,13 @@ Use the privacy URL in Play Console and add an accessible privacy-policy link in
 - The public contact address is edenmings@gmail.com. Do not commit identity documents, banking information, signing keys, credentials, or player data.
 - Review policy wording when game behavior changes. This is a factual disclosure draft, not legal certification.
 
-Last content review: 2026-11-23.
+Last content review: 2026-12-03.
+
+## Crate Escape release checklist
+
+- Both games use the same public privacy URL: https://edenming.github.io/privacy.html.
+- Crate Escape was added based on the developer confirming local-only gameplay saves and the same advertising practices as Woof Box. Its AdMob integration is in progress; the public policy distinguishes ad-supported releases from offline development builds.
+- Confirm Crate Escape target audience / age treatment, production package name, actual ad formats, SDK versions, UMP choices and privacy-options entry before submission. Do not use the prototype package as an assumed production identifier. The policy only attributes the previously declared 13+ audience to Woof Box.
+- Add the shared privacy-policy URL inside Crate Escape and to its Play listing. This website update does not change the app or implement consent.
+- app-ads.txt is unchanged. Its existing publisher entry can cover both apps only if both use this AdMob publisher account and list this developer website. Check the personalized snippet for each account in AdMob; app IDs and ad unit IDs are not app-ads.txt entries.
+- Data Safety must include AdMob collection / sharing, not a blanket claim of no data collection. Verify against the final release SDK configuration, including any mediation adapters.
