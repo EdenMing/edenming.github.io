@@ -1,0 +1,261 @@
+[
+  {
+    "id": "woof-box",
+    "name": "Woof Box",
+    "fullName": "Woof Box - Dog Logic Puzzle",
+    "number": "01",
+    "tone": "woof",
+    "tag": "A little logic. A lot of personality.",
+    "description": "Read the grid. Follow the clues. Find a home for every dog.",
+    "detail": "A dog-themed logic puzzle for your next quiet break. Work through main levels and daily challenges, earn Paw Power through play, and make your Kennel your own.",
+    "features": [
+      "Logic puzzles & daily challenges",
+      "Dogs, scenes & music to unlock",
+      "Local progress. No account needed."
+    ],
+    "logo": "woof-logo",
+    "screen": "woof-home",
+    "prop": "woof-dog",
+    "storeUrl": null,
+    "galleryTitle": "A look around Woof Box.",
+    "galleryIntro": "A warm welcome, a winding path, and a few familiar faces along the way.",
+    "gallery": [
+      {
+        "image": "woof-home",
+        "label": "01 / A warm welcome",
+        "alt": "Woof Box home screen with main level and daily challenge buttons",
+        "width": 810,
+        "height": 1800
+      },
+      {
+        "image": "woof-map",
+        "label": "02 / Follow the trail",
+        "alt": "Woof Box First Steps map with numbered levels and a golden retriever milestone",
+        "width": 675,
+        "height": 1500
+      }
+    ],
+    "artTitle": "Every dog has its day.",
+    "artIntro": "Meet the whole pack. All 12 dogs, in their victory-screen portraits. Swipe or use the arrows to find your favourite.",
+    "art": [
+      {
+        "image": "woof-win-husky",
+        "width": 800,
+        "height": 847,
+        "label": "Husky",
+        "alt": "Husky victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-golden-retriever",
+        "width": 800,
+        "height": 847,
+        "label": "Golden retriever",
+        "alt": "Golden retriever victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-border-collie",
+        "width": 800,
+        "height": 847,
+        "label": "Border collie",
+        "alt": "Border collie victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-corgi",
+        "width": 800,
+        "height": 847,
+        "label": "Corgi",
+        "alt": "Corgi victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-samoyed",
+        "width": 800,
+        "height": 847,
+        "label": "Samoyed",
+        "alt": "Samoyed victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-springer",
+        "width": 800,
+        "height": 847,
+        "label": "Springer spaniel",
+        "alt": "Springer spaniel victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-bulldog",
+        "width": 800,
+        "height": 847,
+        "label": "Bulldog",
+        "alt": "Bulldog victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-german-shepherd",
+        "width": 800,
+        "height": 847,
+        "label": "German shepherd",
+        "alt": "German shepherd victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-chihuahua",
+        "width": 800,
+        "height": 847,
+        "label": "Chihuahua",
+        "alt": "Chihuahua victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-afghan-hound",
+        "width": 800,
+        "height": 847,
+        "label": "Afghan hound",
+        "alt": "Afghan hound victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-pomeranian-cat-hat",
+        "width": 800,
+        "height": 847,
+        "label": "Pomeranian",
+        "alt": "Pomeranian victory illustration from Woof Box"
+      },
+      {
+        "image": "woof-win-wolfdog",
+        "width": 800,
+        "height": 847,
+        "label": "Czech wolfdog",
+        "alt": "Czech wolfdog victory illustration from Woof Box"
+      }
+    ],
+    "playTitle": "Look closely. Find the fit.",
+    "playCopy": "Read the grid and follow the clues to work out where every dog belongs. Between puzzles, explore the map, take on a daily challenge, and make your Kennel your own.",
+    "artMode": "dogs"
+  },
+  {
+    "id": "crate-escape",
+    "name": "Crate Escape",
+    "fullName": "Crate Escape",
+    "number": "02",
+    "tone": "crate",
+    "tag": "One more move. One way out.",
+    "description": "Slide the crates. Rethink the route. Find your way out.",
+    "detail": "A tactile sliding puzzle with wooden crates, stone obstacles, and an exit worth thinking about. Study the board, choose your moves, and untangle the way forward.",
+    "features": [
+      "Sliding-crate logic puzzles",
+      "Tactile boards & a glowing exit",
+      "Local progress. No account needed."
+    ],
+    "logo": "crate-logo",
+    "screen": "crate-board",
+    "prop": "crate-prop",
+    "storeUrl": null,
+    "galleryTitle": "Find your way through.",
+    "galleryIntro": "From the chapter screen to the puzzle board: a closer look at Crate Escape.",
+    "gallery": [
+      {
+        "image": "crate-home",
+        "label": "01 / The starting point",
+        "alt": "Crate Escape home screen with its orange and teal logo",
+        "width": 540,
+        "height": 1170
+      },
+      {
+        "image": "crate-levels",
+        "label": "02 / Choose a puzzle",
+        "alt": "Cozy Cargo chapter selection screen with six numbered levels",
+        "width": 540,
+        "height": 1170
+      },
+      {
+        "image": "crate-play",
+        "label": "03 / Make your move",
+        "alt": "Crate Escape board with a selected wooden crate and exit arrow",
+        "width": 540,
+        "height": 1170
+      }
+    ],
+    "artTitle": "One puzzle. Different worlds.",
+    "artIntro": "Explore the 10 visual themes of Crate Escape, from Cozy Cargo to Moonlit Market.",
+    "art": [
+      {
+        "image": "crate-theme-normal",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-normal-bg",
+        "label": "Cozy Cargo",
+        "alt": "Cozy Cargo themed crate artwork"
+      },
+      {
+        "image": "crate-theme-dune-depot",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-dune-depot-bg",
+        "label": "Dune Depot",
+        "alt": "Dune Depot themed crate artwork"
+      },
+      {
+        "image": "crate-theme-frost-freight",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-frost-freight-bg",
+        "label": "Frost Freight",
+        "alt": "Frost Freight themed crate artwork"
+      },
+      {
+        "image": "crate-theme-copper-works",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-copper-works-bg",
+        "label": "Copper Works",
+        "alt": "Copper Works themed crate artwork"
+      },
+      {
+        "image": "crate-theme-coral-cargo",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-coral-cargo-bg",
+        "label": "Coral Cargo",
+        "alt": "Coral Cargo themed crate artwork"
+      },
+      {
+        "image": "crate-theme-orbit-express",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-orbit-express-bg",
+        "label": "Orbit Express",
+        "alt": "Orbit Express themed crate artwork"
+      },
+      {
+        "image": "crate-theme-mossy-mail",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-mossy-mail-bg",
+        "label": "Mossy Mail",
+        "alt": "Mossy Mail themed crate artwork"
+      },
+      {
+        "image": "crate-theme-candy-dispatch",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-candy-dispatch-bg",
+        "label": "Candy Dispatch",
+        "alt": "Candy Dispatch themed crate artwork"
+      },
+      {
+        "image": "crate-theme-ember-cargo",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-ember-cargo-bg",
+        "label": "Ember Cargo",
+        "alt": "Ember Cargo themed crate artwork"
+      },
+      {
+        "image": "crate-theme-moonlit-market",
+        "width": 512,
+        "height": 512,
+        "background": "crate-theme-moonlit-market-bg",
+        "label": "Moonlit Market",
+        "alt": "Moonlit Market themed crate artwork"
+      }
+    ],
+    "playTitle": "A simple move. A new possibility.",
+    "playCopy": "Study the spaces, slide a crate, and see how the route changes. Wooden crates and stone obstacles turn a small board into a puzzle worth a second look.",
+    "artMode": "themes"
+  }
+]

@@ -1,6 +1,55 @@
 # EDM Games · Woof Box - Dog Logic Puzzle & Crate Escape
 
-Static developer website. No build step, external fonts, JavaScript, or site analytics.
+Static studio website for GitHub Pages. No npm dependencies, external fonts, site analytics, or third-party requests. `studio.js` progressively enhances the native scroll experience; all content and navigation work without it. Legal pages retain their original stylesheet.
+
+## Local preview
+
+```sh
+python -m http.server 8765 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:8765. Never use this development server as a public production server.
+
+## Project structure
+
+- `index.html`: studio home, screen showcase, game catalog, studio and contact.
+- `studio.css` / `studio.js`: responsive studio design and motion.
+- `games.json`: source of truth for catalog records.
+- `games/*.html`: generated static detail pages.
+- `tools/game-template.html`: editable game-page template.
+- `support.html`: contact and native, keyboard-accessible FAQ.
+- `privacy.html`, `styles.css`, `app-ads.txt`: retained legal / publisher files.
+- `brand-spec.md`: design decisions and source asset inventory.
+
+## Add a game / change a store link
+
+1. Add a record in `games.json`; keep `id` unique, lowercase, hyphen-separated. Use `tone` of `woof` or `crate` for existing art treatments, or add a new treatment in CSS.
+2. Put optimized WebP logo, screen and prop images in `assets/games/`; use their filenames without extension in the JSON.
+3. Add `gallery` screenshots and `art` asset records with `image` (WebP basename), `label`, descriptive `alt`, `width`, and `height`. Add `galleryTitle`, `galleryIntro`, `artTitle`, `artIntro`, `playTitle`, and `playCopy` for the expanded detail-page sections. Full-image links work without JavaScript.
+4. Keep `storeUrl: null` until the public listing is verified. Then use the real `https://play.google.com/store/apps/details?id=...` URL.
+5. Run `python tools/build.py`. This regenerates game pages, homepage catalog and sitemap. Other homepage sections are hand-curated.
+6. Run `python tools/check.py`, `node --check studio.js`, and `git diff --check`.
+7. Review desktop, mobile, keyboard navigation and reduced-motion behavior before publishing.
+
+Do not hand-edit generated game pages: edit the JSON or template instead. The site is committed as plain files so GitHub Pages needs no build service.
+
+### Developer identity
+
+EDM Games is one independent developer's label, not a team. Public marketing/support copy uses first-person singular. The About section explicitly covers design, code, visuals, testing, publishing, and support. Existing legal disclosures remain unchanged by the visual redesign.
+
+### Dog portraits and theme collection
+
+`artMode: "dogs"` creates the horizontally scrolling victory-portrait gallery. `artMode: "themes"` creates the theme grid and uses the `background` WebP basename in each art record. Other games default to the original art grid. The sections are directly linkable with `#collection`.
+
+To refresh these source assets locally, run `python tools/export_showcases.py` (optional Pillow dependency and local game source paths required), then `python tools/build.py`. The exporter does not edit either game project. No source-game access or Pillow is needed to build, browse, or publish the already exported site.
+
+## Remaining launch work
+
+- Replace development captures with approved final release imagery / optional gameplay clips.
+- Verify game descriptions and release status, then add confirmed store links.
+- Review studio copy and branding with the owner.
+- Test on physical Android and iOS browsers, including reduced motion and keyboard navigation.
+- Re-check live links after a user-approved deployment. Local development does not publish anything.
 
 ## Publish with GitHub Pages
 
@@ -20,7 +69,7 @@ Use the privacy URL in Play Console and add an accessible privacy-policy link in
 - Check whether Android backup is enabled in the final merged manifest. The policy distinguishes system backups from developer-operated cloud saves.
 - Reconfirm the publisher ID and app-ads.txt snippet in AdMob.
 - There is no account, own level telemetry, or BigQuery integration at present. Update disclosures and obtain any required consent BEFORE introducing new processing.
-- The public contact address is edenmings@gmail.com. Do not commit identity documents, banking information, signing keys, credentials, or player data.
+- The public contact address is edenming.1007@gmail.com. Do not commit identity documents, banking information, signing keys, credentials, or player data.
 - Review policy wording when game behavior changes. This is a factual disclosure draft, not legal certification.
 
 Last content review: 2026-12-03.
