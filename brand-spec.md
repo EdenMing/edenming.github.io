@@ -1,6 +1,13 @@
 # EDM Games — studio design system
 
-Redesign / overhaul of the studio home, not the games themselves.
+## Studio homepage
+
+- The homepage introduces EDEN as a solo developer, followed by the published games, Project Wayfarer, and direct contact.
+- `assets/home/woof-icon.png` is the original borderless launcher icon from `WoofBox/woofbox-game/assets/launcher/icon_192.png`. The Crate Escape icon and both games' homepage screenshots come from the public Google Play listings. The EDM Games mark comes from `WoofBox/branding/edm-games-icon-512.png`.
+- `wayfarer-aqueduct.webp` comes from `wayfarer/art/concepts/level-02/mistwheel-v1/05-forked-aqueduct.png`. The two path overlays illustrate the equipment choice on that concept artwork.
+- Bricolage Grotesque and DM Sans are self-hosted. License files are in `assets/fonts/`.
+
+## Game galleries and support
 
 - Ink `#151716`, paper `#f3f0e7`, orange `#ff6b35`, pale green `#c9e79a`.
 - Arial/Helvetica system stack; oversized tight headlines, small editorial labels.

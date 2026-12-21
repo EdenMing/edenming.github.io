@@ -1,6 +1,6 @@
 # EDM Games · Woof Box - Dog Logic Puzzle & Crate Escape
 
-Static studio website for GitHub Pages. No npm dependencies, external fonts, site analytics, or third-party requests. `studio.js` progressively enhances the native scroll experience; all content and navigation work without it. Legal pages retain their original stylesheet.
+Static studio website for GitHub Pages. Fonts and images are hosted locally. `home.js` adds the Wayfarer route preview, and `studio.js` enhances the existing game galleries. Game and contact links work without JavaScript. Legal pages retain their original stylesheet.
 
 ## Local preview
 
@@ -12,8 +12,8 @@ Open http://127.0.0.1:8765. Never use this development server as a public produc
 
 ## Project structure
 
-- `index.html`: studio home, screen showcase, game catalog, studio and contact.
-- `studio.css` / `studio.js`: responsive studio design and motion.
+- `index.html`, `home.css`, and `home.js`: homepage, game catalog, Wayfarer preview, and contact.
+- `studio.css` and `studio.js`: styling and interaction for the game and support pages.
 - `games.json`: source of truth for catalog records.
 - `games/*.html`: generated static detail pages.
 - `tools/game-template.html`: editable game-page template.
@@ -26,9 +26,9 @@ Open http://127.0.0.1:8765. Never use this development server as a public produc
 1. Add a record in `games.json`; keep `id` unique, lowercase, hyphen-separated. Use `tone` of `woof` or `crate` for existing art treatments, or add a new treatment in CSS.
 2. Put optimized WebP logo, screen and prop images in `assets/games/`; use their filenames without extension in the JSON.
 3. Add `gallery` screenshots and `art` asset records with `image` (WebP basename), `label`, descriptive `alt`, `width`, and `height`. Add `galleryTitle`, `galleryIntro`, `artTitle`, `artIntro`, `playTitle`, and `playCopy` for the expanded detail-page sections. Full-image links work without JavaScript.
-4. Keep `storeUrl: null` until the public listing is verified. Then use the real `https://play.google.com/store/apps/details?id=...` URL.
+4. Keep `storeUrl: null` until the public listing is verified. Then use the real `https://play.google.com/store/apps/details?id=...` URL. To feature an app icon and up to two screenshots on the homepage, supply a `home` record pointing to files in `assets/home/`.
 5. Run `python tools/build.py`. This regenerates game pages, homepage catalog and sitemap. Other homepage sections are hand-curated.
-6. Run `python tools/check.py`, `node --check studio.js`, and `git diff --check`.
+6. Run `python tools/check.py`, `node --check home.js`, `node --check studio.js`, and `git diff --check`.
 7. Review desktop, mobile, keyboard navigation and reduced-motion behavior before publishing.
 
 Do not hand-edit generated game pages: edit the JSON or template instead. The site is committed as plain files so GitHub Pages needs no build service.

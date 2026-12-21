@@ -7,6 +7,54 @@ from html import escape
 ROOT = Path(__file__).resolve().parents[1]
 games = json.loads((ROOT / 'games.json').read_text(encoding='utf-8'))
 template = (ROOT / 'tools/game-template.html').read_text(encoding='utf-8')
+
+def render_home_card(game, values):
+    home = game.get('home')
+    if home:
+        icon_file = home['icon']
+        if not re.fullmatch(r'[a-z0-9-]+\.(?:png|webp)', icon_file):
+            raise ValueError(f'Unsafe app icon: {icon_file}')
+        icon = f'<img class="app-icon" src="assets/home/{icon_file}" alt="" width="192" height="192">'
+        screenshots = []
+        for screen, css_class in zip(home['screens'], ('main-shot', 'second-shot')):
+            filename = screen['file']
+            if not re.fullmatch(r'[a-z0-9-]+\.webp', filename):
+                raise ValueError(f'Unsafe homepage screenshot: {filename}')
+            width, height = int(screen['width']), int(screen['height'])
+            if width <= 0 or height <= 0:
+                raise ValueError('Homepage screenshot dimensions must be positive')
+            alt = escape(screen['alt'], quote=True)
+            screenshots.append(f'<img class="{css_class}" src="assets/home/{filename}" alt="{alt}" width="{width}" height="{height}" decoding="async">')
+    else:
+        icon = f'<img class="app-icon" src="assets/games/{values["logo"]}.webp" alt="">'
+        screenshots = [f'<img class="main-shot" src="assets/games/{values["screen"]}.webp" alt="{values["name"]} gameplay" decoding="async">']
+
+    name = values['name']
+    store_link = ''
+    if game.get('storeUrl'):
+        store_link = (
+            f'<a class="button store" href="{values["storeUrl"]}" aria-label="{name} on Google Play">'
+            'Google Play <span aria-hidden="true">↗</span></a>'
+        )
+
+    gallery = '\n              '.join(screenshots)
+    return f'''        <article class="game {values['tone']}">
+          <div class="info">
+            {icon}
+            <h3>{name}</h3>
+            <p>{values['description']}</p>
+            {store_link}
+            <a class="game-detail" href="games/{values['id']}.html" aria-label="{name} game details">Game details <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="preview">
+            <div class="stills">
+              {gallery}
+            </div>
+          </div>
+        </article>'''
+
+
+
 cards = []
 for i, game in enumerate(games):
     for field in ('id', 'tone', 'logo', 'screen', 'prop'):
@@ -52,10 +100,11 @@ for i, game in enumerate(games):
         values['release_html'] = f'<a class="pill-link" href="{g["storeUrl"]}">Get it on Google Play ↗</a>'
     page = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m[1]], template)
     (ROOT / 'games' / (game['id'] + '.html')).write_text(page, encoding='utf-8')
-    cards.append(f'''<a class="game-card {g['tone']}" href="games/{g['id']}.html"><div class="card-art"><span class="card-number">{g['number']} / EDM GAMES</span><img class="card-logo" src="assets/games/{g['logo']}.webp" alt="{g['name']}" loading="lazy"><img class="card-prop" src="assets/games/{g['prop']}.webp" alt="" loading="lazy"><span class="card-open" aria-hidden="true">↗</span></div><div class="card-caption"><div><h3>{g['name']}</h3><p>{g['description']}</p></div><span class="card-genre">PUZZLE / ANDROID</span></div></a>''')
+    cards.append(render_home_card(game, g))
 index = ROOT / 'index.html'
 html = index.read_text(encoding='utf-8')
-html, count = re.subn(r'<!-- CATALOG START -->.*?<!-- CATALOG END -->', '<!-- CATALOG START -->\n' + '\n'.join(cards) + '\n<!-- CATALOG END -->', html, flags=re.S)
+catalog = '<!-- CATALOG START -->\n' + '\n'.join(cards) + '\n        <!-- CATALOG END -->'
+html, count = re.subn(r'<!-- CATALOG START -->.*?<!-- CATALOG END -->', lambda _: catalog, html, flags=re.S)
 if count != 1:
     raise ValueError('Expected one catalog marker pair')
 index.write_text(html, encoding='utf-8')

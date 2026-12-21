@@ -6,7 +6,7 @@
     "number": "01",
     "tone": "woof",
     "tag": "A little logic. A lot of personality.",
-    "description": "Read the grid. Follow the clues. Find a home for every dog.",
+    "description": "Read the clues, find a place for every dog, and make your Kennel your own.",
     "detail": "A dog-themed logic puzzle for your next quiet break. Work through main levels and daily challenges, earn Paw Power through play, and make your Kennel your own.",
     "features": [
       "Logic puzzles & daily challenges",
@@ -16,7 +16,24 @@
     "logo": "woof-logo",
     "screen": "woof-home",
     "prop": "woof-dog",
-    "storeUrl": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.edenming.woofbox",
+    "home": {
+      "icon": "woof-icon.png",
+      "screens": [
+        {
+          "file": "woof-puzzle.webp",
+          "alt": "Woof Box logic puzzle with colored zones and dogs",
+          "width": 430,
+          "height": 688
+        },
+        {
+          "file": "woof-shop.webp",
+          "alt": "Dogs to collect in the Paw Shop",
+          "width": 430,
+          "height": 764
+        }
+      ]
+    },
     "galleryTitle": "A look around Woof Box.",
     "galleryIntro": "A warm welcome, a winding path, and a few familiar faces along the way.",
     "gallery": [
@@ -134,7 +151,7 @@
     "number": "02",
     "tone": "crate",
     "tag": "One more move. One way out.",
-    "description": "Slide the crates. Rethink the route. Find your way out.",
+    "description": "Slide wooden crates, rethink the board, and clear a path to the exit.",
     "detail": "A tactile sliding puzzle with wooden crates, stone obstacles, and an exit worth thinking about. Study the board, choose your moves, and untangle the way forward.",
     "features": [
       "Sliding-crate logic puzzles",
@@ -144,7 +161,24 @@
     "logo": "crate-logo",
     "screen": "crate-board",
     "prop": "crate-prop",
-    "storeUrl": null,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.edenming.crateescape",
+    "home": {
+      "icon": "crate-icon.webp",
+      "screens": [
+        {
+          "file": "crate-puzzle.webp",
+          "alt": "Crate Escape board with wooden crates and stone obstacles",
+          "width": 430,
+          "height": 686
+        },
+        {
+          "file": "crate-chapters.webp",
+          "alt": "Cozy Cargo chapter level selection",
+          "width": 430,
+          "height": 764
+        }
+      ]
+    },
     "galleryTitle": "Find your way through.",
     "galleryIntro": "From the chapter screen to the puzzle board: a closer look at Crate Escape.",
     "gallery": [
